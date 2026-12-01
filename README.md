@@ -25,7 +25,7 @@ The Hokusai images are kept in `images/met/`, each at 1600 and 800 pixels (`met-
 
 ### Adding your own waves
 
-On `tattoo/index.html`, replace the box `<div class="placeholder">…</div>` with your pictures, for example:
+On `tattoo/index.html`, add your pictures under 'The wave on the skin', for example:
 
 ```html
 <figure><img src="../images/wave-01.jpg" alt="Wave tattoo by Yoso, back piece, 2026"><figcaption>Back piece, 2026.</figcaption></figure>
