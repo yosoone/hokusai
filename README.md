@@ -42,6 +42,10 @@ To add a link, copy an existing `<a class="buy" …>…</a><span class="ad">(ad)
 
 Every page has its own title, description, canonical address and structured data (JSON-LD) in the `<head>`. `sitemap.xml` lists the pages; add any new page there. `robots.txt` lets search engines in and keeps AI training crawlers out.
 
+## Top of the page
+
+This site shows a small round crop of the Great Wave's crest at the top (`.wave-mark` in `assets/style.css`) instead of the family mark, by Yoso's choice. It links to this site's home; the footer's 'Yoso' still links to the hub.
+
 ## Mailing list
 
 This site has no sign-up form (Yoso's choice). `HAS_LIST = False` at the top of `check.py` turns that check off.

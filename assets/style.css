@@ -162,3 +162,12 @@ footer.site p { margin: 0 0 6px; }
 .shop-list.pics .cloth { stroke: #6f6a60; stroke-width: 2; }
 .shop-list.pics .handle { fill: none; stroke: #8a7a5c; stroke-width: 9; }
 .shop-list.pics .what { display: block; font-size: 19px; line-height: 1.3; margin-bottom: 4px; }
+
+/* A small wave at the top, cut from the Great Wave's crest (Met JP1847, public domain).
+   It replaces the family mark on this site by Yoso's choice (1 December 2026); the footer still links to the hub. */
+.wave-mark {
+  display: block; width: 56px; height: 56px; margin: 22px auto 0; border-radius: 50%;
+  background: #f4efe4 url("https://collectionapi.metmuseum.org/api/collection/v1/iiif/45434/134438/main-image") -40px -44px / 224px auto no-repeat;
+  box-shadow: 0 0 0 1px var(--line);
+}
+.wave-mark:hover { box-shadow: 0 0 0 2px var(--blue); }
