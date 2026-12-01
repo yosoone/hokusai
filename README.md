@@ -10,6 +10,7 @@ Live at <https://hokusai.yoso.one>. Plain HTML and CSS, published with GitHub Pa
 | --- | --- |
 | Home | `index.html` |
 | The Great Wave | `great-wave/index.html` |
+| Thirty-six Views of Mount Fuji | `thirty-six-views/index.html` |
 | Life and names | `life/index.html` |
 | Manga | `manga/index.html` |
 | Hokusai and the tattoo | `tattoo/index.html` |
@@ -20,7 +21,7 @@ Styles are in `assets/style.css`. Each folder holds one `index.html`, so address
 
 ## Images
 
-The Hokusai images load from The Metropolitan Museum of Art's own image server. They are public domain under the Met's Open Access programme (CC0). Each image links to its page at the Met, where the full-size file can be downloaded. To keep a copy here instead, save it in `images/` and change the `src` in the page.
+The Hokusai images are kept in `images/met/`, each at 1600 and 800 pixels (`met-<Met object number>-1600.jpg` and `-800.jpg`). They are public domain under The Metropolitan Museum of Art's Open Access programme (CC0) and were downloaded on 1 December 2026. `images/met/manifest.json` lists every file with its title, date, accession number, credit line and Met page. Each picture on the site links to its page at the Met.
 
 ### Adding your own waves
 

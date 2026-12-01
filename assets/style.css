@@ -167,7 +167,16 @@ footer.site p { margin: 0 0 6px; }
    It replaces the family mark on this site by Yoso's choice (1 December 2026); the footer still links to the hub. */
 .wave-mark {
   display: block; width: 56px; height: 56px; margin: 22px auto 0; border-radius: 50%;
-  background: #f4efe4 url("https://collectionapi.metmuseum.org/api/collection/v1/iiif/45434/134438/main-image") -40px -44px / 224px auto no-repeat;
+  background: #f4efe4 url("../images/met/met-45434-1600.jpg") -40px -44px / 224px auto no-repeat;
   box-shadow: 0 0 0 1px var(--line);
 }
 .wave-mark:hover { box-shadow: 0 0 0 2px var(--blue); }
+
+/* Thirty-six Views gallery */
+.v36-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 22px 18px; margin: 28px 0 40px; }
+.v36 { margin: 0; }
+.v36 img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--blue-soft); }
+.v36 figcaption { margin-top: 6px; font-size: 14px; line-height: 1.45; }
+.v36 figcaption strong { display: block; font-family: "Shippori Mincho", serif; font-weight: 500; font-size: 17px; color: var(--ink); }
+.v36 figcaption i { display: block; color: var(--muted); }
+.v36 figcaption span { display: block; font-family: "IBM Plex Mono", monospace; font-size: 12px; letter-spacing: .06em; color: var(--muted); }
