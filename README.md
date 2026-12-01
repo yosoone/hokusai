@@ -1,0 +1,66 @@
+# Hokusai 北斎
+
+A guide to Katsushika Hokusai and the Great Wave by Yoso, tattoo artist in Miyazaki: his life, the Great Wave, the Manga, his place in the history of Japanese tattoo, free public-domain images, and a shop of books, prints and wear with Amazon affiliate links.
+
+Live at <https://hokusai.yoso.one>. Plain HTML and CSS, published with GitHub Pages. No build tool: edit the pages directly.
+
+## Pages
+
+| Page | File |
+| --- | --- |
+| Home | `index.html` |
+| The Great Wave | `great-wave/index.html` |
+| Life and names | `life/index.html` |
+| Manga | `manga/index.html` |
+| Hokusai and the tattoo | `tattoo/index.html` |
+| Free images | `free-images/index.html` |
+| Shop | `shop/index.html` |
+
+Styles are in `assets/style.css`. Each folder holds one `index.html`, so addresses stay clean (`/great-wave/`).
+
+## Images
+
+The Hokusai images load from The Metropolitan Museum of Art's own image server. They are public domain under the Met's Open Access programme (CC0). Each image links to its page at the Met, where the full-size file can be downloaded. To keep a copy here instead, save it in `images/` and change the `src` in the page.
+
+### Adding your own waves
+
+On `tattoo/index.html`, replace the box `<div class="placeholder">…</div>` with your pictures, for example:
+
+```html
+<figure><img src="../images/wave-01.jpg" alt="Wave tattoo by Yoso, back piece, 2026"><figcaption>Back piece, 2026.</figcaption></figure>
+```
+
+Put the photo in `images/`. Every image needs alt text naming the work and the medium.
+
+## Affiliate links
+
+Amazon links carry the tag `yosotattoostu-20`, open in a new tab, are marked `rel="sponsored"` and show a small (ad) label. Every footer carries the Amazon Associates statement. Books link to a single edition (`/dp/ISBN`); prints and wear link to an Amazon search, which keeps working when listings change.
+
+To add a link, copy an existing `<a class="buy" …>…</a><span class="ad">(ad)</span>` and change the address. Keep the (ad) label: Amazon requires a label beside every paid link.
+
+## Search engines
+
+Every page has its own title, description, canonical address and structured data (JSON-LD) in the `<head>`. `sitemap.xml` lists the pages; add any new page there. `robots.txt` lets search engines in and keeps AI training crawlers out.
+
+## Mailing list
+
+This site has no sign-up form (Yoso's choice). `HAS_LIST = False` at the top of `check.py` turns that check off.
+
+## Publishing an update (beta number)
+
+The footer of every page shows the beta number. To publish, in this folder:
+
+```
+python3 release.py "What changed"
+```
+
+It moves the number in `VERSION` up by one, writes it into every footer, runs `check.py` (and puts everything back if the check fails), then commits and pushes. Run `python3 check.py` on its own any time.
+
+## Undo
+
+```
+git revert HEAD
+git push
+```
+
+© 2026 Yoso
