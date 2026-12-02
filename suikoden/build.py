@@ -3,15 +3,16 @@
 
 Each spread is a page opening from the Met's copy of Shinpen suiko gaden (2013.715a–d).
 'id' is the Met's file name (volume letter a–d, then the opening number).
-Images are shown from the Met's own image server (public domain, CC0) until local copies
-are added to images/met/.
+Images live in images/met/ as suikoden-<id>-1600.jpg and -800.jpg, made from the Met's
+4000 px scans (public domain, CC0), downloaded 2 December 2026.
 """
 from pathlib import Path
 
 VERSION = (Path(__file__).resolve().parent.parent / "VERSION").read_text().strip()
 
-MET = "https://images.metmuseum.org/CRDImages/as/web-large/2013_715_a_d_{}.jpg"   # 599 px wide
-MET_FULL = "https://images.metmuseum.org/CRDImages/as/original/2013_715_a_d_{}.jpg"  # 4000 px, for the viewer
+def MET_FILE(spread_id, w):
+    return f"suikoden-{spread_id.replace('_', '')}-{w}.jpg"   # in images/met/, from the Met's 4000 px scans
+
 BOOK = "<i>Shinpen suiko gaden</i>"
 CREDIT = "The Metropolitan Museum of Art, 2013.715a–d, public domain"
 
@@ -101,12 +102,12 @@ QUOTES = {
 
 
 def figure(spread_id, cap_ja, cap_en, story, alt):
-    url = MET.format(spread_id)
-    full = MET_FULL.format(spread_id)
+    url = "../images/met/" + MET_FILE(spread_id, 800)
+    full = "../images/met/" + MET_FILE(spread_id, 1600)
     vol = spread_id[0]
     volname = {"a": "1", "b": "2", "c": "3", "d": "4"}[vol]
     return (
-        f'<figure id="{spread_id}"><a class="zoom" href="{full}"><img src="{url}" width="599" height="400" '
+        f'<figure id="{spread_id}"><a class="zoom" href="{full}"><img src="{url}" width="800" height="534" '
         f'alt="{alt}. Opening from Shinpen suiko gaden, woodblock-printed book illustrated by Katsushika Hokusai" '
         f'loading="lazy" decoding="async"></a>'
         f'<figcaption><span class="cap-ja" lang="ja">{cap_ja}</span> · {cap_en} '
@@ -132,7 +133,7 @@ for title, key, intro, spreads in SECTIONS:
     for s in spreads:
         body.append(figure(*s))
 
-LEAD = MET.format("a_27")
+LEAD = "https://hokusai.yoso.one/images/met/" + MET_FILE("a_27", 800)
 DESC = ("Hokusai's pictures for the Water Margin (Shinpen suiko gaden): the tattooed heroes Shi Jin and "
         "Lu Zhishen, scene by scene, with the stories behind them.")
 

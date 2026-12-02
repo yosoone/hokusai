@@ -26,7 +26,7 @@ The Hokusai images are kept in `images/met/`, each at 1600 and 800 pixels (`met-
 
 ### The Water Margin (Suikoden)
 
-`suikoden/index.html` is written by `suikoden/build.py`: edit the `SECTIONS` list there (one entry per picture: the Met file name such as `a_27`, the Japanese caption cut into the block, its English, the story and the alt text), then run `python3 suikoden/build.py`. The pictures come from the Met's copy of *Shinpen suiko gaden* (2013.715a–d, CC0) and are, for now, shown from the Met's own image server (`images.metmuseum.org/CRDImages/as/web-large/2013_715_a_d_<file>.jpg`). The lead picture on the tattoo page and two home-page cards use the same addresses. To host copies here instead, save them in `images/met/` and change `MET` in `build.py`.
+`suikoden/index.html` is written by `suikoden/build.py`: edit the `SECTIONS` list there (one entry per picture: the Met file name such as `a_27`, the Japanese caption cut into the block, its English, the story and the alt text), then run `python3 suikoden/build.py`. The pictures come from the Met's copy of *Shinpen suiko gaden* (2013.715a–d, CC0). They are kept in `images/met/` as `suikoden-<opening>-1600.jpg` and `-800.jpg` (for example `suikoden-a27-800.jpg`), made from the Met's 4000 px scans downloaded on 2 December 2026, and listed in `manifest.json`. To add a picture, save its 1600 and 800 px copies there under the same names, then add it to `SECTIONS`.
 
 ### Adding your own waves
 
