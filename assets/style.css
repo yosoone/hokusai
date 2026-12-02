@@ -223,3 +223,9 @@ footer.site p { margin: 0 0 6px; }
 .viewer-bar button { font-size: 26px; padding: 0 0 3px; width: 44px; }
 .viewer-bar a:hover, .viewer-bar button:hover { border-color: #ece6d8; }
 a.zoom { cursor: zoom-in; }
+
+/* Suikoden: quoted lines from the novel and the book's own captions */
+blockquote.source { margin: 20px 0; padding: 4px 0 4px 18px; border-left: 2px solid var(--gold); }
+blockquote.source p { margin: 0 0 6px; }
+blockquote.source .ja { font-size: 19px; line-height: 1.8; }
+.cap-ja { font-family: "Shippori Mincho", serif; color: var(--blue); }

@@ -14,6 +14,7 @@ Live at <https://hokusai.yoso.one>. Plain HTML and CSS, published with GitHub Pa
 | Life and names | `life/index.html` |
 | Manga | `manga/index.html` |
 | Hokusai and the tattoo | `tattoo/index.html` |
+| The Water Margin (Suikoden) | `suikoden/index.html`, written by `suikoden/build.py` |
 | Free images | `free-images/index.html` |
 | Shop | `shop/index.html` |
 
@@ -22,6 +23,10 @@ Styles are in `assets/style.css`. Each folder holds one `index.html`, so address
 ## Images
 
 The Hokusai images are kept in `images/met/`, each at 1600 and 800 pixels (`met-<Met object number>-1600.jpg` and `-800.jpg`). They are public domain under The Metropolitan Museum of Art's Open Access programme (CC0) and were downloaded on 1 December 2026. `images/met/manifest.json` lists every file with its title, date, accession number, credit line and Met page. Each picture on the site links to its page at the Met.
+
+### The Water Margin (Suikoden)
+
+`suikoden/index.html` is written by `suikoden/build.py`: edit the `SECTIONS` list there (one entry per picture: the Met file name such as `a_27`, the Japanese caption cut into the block, its English, the story and the alt text), then run `python3 suikoden/build.py`. The pictures come from the Met's copy of *Shinpen suiko gaden* (2013.715a–d, CC0) and are, for now, shown from the Met's own image server (`images.metmuseum.org/CRDImages/as/web-large/2013_715_a_d_<file>.jpg`). The lead picture on the tattoo page and two home-page cards use the same addresses. To host copies here instead, save them in `images/met/` and change `MET` in `build.py`.
 
 ### Adding your own waves
 
