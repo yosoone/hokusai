@@ -10,7 +10,8 @@ from pathlib import Path
 
 VERSION = (Path(__file__).resolve().parent.parent / "VERSION").read_text().strip()
 
-MET = "https://images.metmuseum.org/CRDImages/as/web-large/2013_715_a_d_{}.jpg"
+MET = "https://images.metmuseum.org/CRDImages/as/web-large/2013_715_a_d_{}.jpg"   # 599 px wide
+MET_FULL = "https://images.metmuseum.org/CRDImages/as/original/2013_715_a_d_{}.jpg"  # 4000 px, for the viewer
 BOOK = "<i>Shinpen suiko gaden</i>"
 CREDIT = "The Metropolitan Museum of Art, 2013.715a–d, public domain"
 
@@ -101,10 +102,11 @@ QUOTES = {
 
 def figure(spread_id, cap_ja, cap_en, story, alt):
     url = MET.format(spread_id)
+    full = MET_FULL.format(spread_id)
     vol = spread_id[0]
     volname = {"a": "1", "b": "2", "c": "3", "d": "4"}[vol]
     return (
-        f'<figure id="{spread_id}"><a class="zoom" href="{url}"><img src="{url}" '
+        f'<figure id="{spread_id}"><a class="zoom" href="{full}"><img src="{url}" width="599" height="400" '
         f'alt="{alt}. Opening from Shinpen suiko gaden, woodblock-printed book illustrated by Katsushika Hokusai" '
         f'loading="lazy" decoding="async"></a>'
         f'<figcaption><span class="cap-ja" lang="ja">{cap_ja}</span> · {cap_en} '
